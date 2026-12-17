@@ -8,11 +8,11 @@ Matrícula: 2025-3103
 
 Aplicación en C# (Windows Forms) para el almacén "La Económica". Controla las entradas y salidas de un producto y avisa cuándo reponerlo.
 
-## Datos de entrada
+# Datos de entrada
 
 Código, producto, costo, existencia, mínimo, movimiento y tipo de movimiento (entrada o salida).
 
-## Proceso
+# Proceso
 
 - Registrar: valida los datos, los guarda en variables, calcula el valor del inventario (existencia × costo) y bloquea los campos.
 - Aplicar: suma (entrada) o resta (salida) el movimiento y actualiza la existencia y el valor. Una salida no puede superar la existencia. Si la existencia es menor o igual al mínimo, avisa que hay que reponer.
